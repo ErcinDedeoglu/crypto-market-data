@@ -1,0 +1,7406 @@
+{
+  "name": "BTC Exchange Supply Ratio",
+  "description": "(BTC Exchange Reserve) / (Total BTC Supply). What % of all Bitcoin is on exchanges. Historically: 5-7% = normal, \u003e10% = high dump risk, \u003c3% = extreme squeeze.",
+  "data_type": "Decimal (%)",
+  "update_frequency": "Daily",
+  "category": "Liquidity/Context",
+  "trading_signal": "High (\u003e8%) → Dump risk. Low (\u003c3%) → Squeeze risk (illiquid, big moves).",
+  "granularity": "daily",
+  "first_data_date": 1670025600000,
+  "last_data_date": 1797638400000,
+  "last_added_date": 1797640371717,
+  "last_modified_date": 1797642311736,
+  "updated_at": 1797645947049,
+  "data": [
+    {
+      "timestamp": 1670025600000,
+      "value": 0.16168788,
+      "last_modified": 1764749884000
+    },
+    {
+      "timestamp": 1670112000000,
+      "value": 0.16161086,
+      "last_modified": 1764749884000
+    },
+    {
+      "timestamp": 1670198400000,
+      "value": 0.16166699,
+      "last_modified": 1764749884000
+    },
+    {
+      "timestamp": 1670284800000,
+      "value": 0.16508364,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1670371200000,
+      "value": 0.16506828,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1670457600000,
+      "value": 0.16496239,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1670544000000,
+      "value": 0.16461254,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1670630400000,
+      "value": 0.16452508,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1670716800000,
+      "value": 0.16441731,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1670803200000,
+      "value": 0.16399725,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1670889600000,
+      "value": 0.16262345,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1670976000000,
+      "value": 0.16227981,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671062400000,
+      "value": 0.16227448,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671148800000,
+      "value": 0.16148228,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671235200000,
+      "value": 0.16114852,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671321600000,
+      "value": 0.1611748,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671408000000,
+      "value": 0.16109225,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671494400000,
+      "value": 0.16120728,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671580800000,
+      "value": 0.16075382,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671667200000,
+      "value": 0.16087165,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671753600000,
+      "value": 0.1611567,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671840000000,
+      "value": 0.16105976,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1671926400000,
+      "value": 0.16111071,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672012800000,
+      "value": 0.16106915,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672099200000,
+      "value": 0.16124375,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672185600000,
+      "value": 0.16136511,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672272000000,
+      "value": 0.16081603,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672358400000,
+      "value": 0.16106092,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672444800000,
+      "value": 0.16130832,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672531200000,
+      "value": 0.16158455,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672617600000,
+      "value": 0.16168314,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672704000000,
+      "value": 0.16166701,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672790400000,
+      "value": 0.16263608,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672876800000,
+      "value": 0.16253708,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1672963200000,
+      "value": 0.16240632,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673049600000,
+      "value": 0.16248069,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673136000000,
+      "value": 0.16253071,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673222400000,
+      "value": 0.16238098,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673308800000,
+      "value": 0.16238118,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673395200000,
+      "value": 0.16221589,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673481600000,
+      "value": 0.16247436,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673568000000,
+      "value": 0.16189162,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673654400000,
+      "value": 0.16228825,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673740800000,
+      "value": 0.16250569,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673827200000,
+      "value": 0.16217319,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1673913600000,
+      "value": 0.16160434,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674000000000,
+      "value": 0.16162416,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674086400000,
+      "value": 0.16170143,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674172800000,
+      "value": 0.16097289,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674259200000,
+      "value": 0.16114592,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674345600000,
+      "value": 0.16120219,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674432000000,
+      "value": 0.16118408,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674518400000,
+      "value": 0.16097339,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674604800000,
+      "value": 0.16101046,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674691200000,
+      "value": 0.16089146,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674777600000,
+      "value": 0.16067959,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674864000000,
+      "value": 0.16063959,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1674950400000,
+      "value": 0.16078645,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675036800000,
+      "value": 0.16083455,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675123200000,
+      "value": 0.16084838,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675209600000,
+      "value": 0.1611565,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675296000000,
+      "value": 0.16101248,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675382400000,
+      "value": 0.16098448,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675468800000,
+      "value": 0.16094012,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675555200000,
+      "value": 0.16103478,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675641600000,
+      "value": 0.16103555,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675728000000,
+      "value": 0.16082625,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675814400000,
+      "value": 0.16086982,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675900800000,
+      "value": 0.16083899,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1675987200000,
+      "value": 0.16119756,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676073600000,
+      "value": 0.16137679,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676160000000,
+      "value": 0.16136268,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676246400000,
+      "value": 0.16140108,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676332800000,
+      "value": 0.16157811,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676419200000,
+      "value": 0.16186469,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676505600000,
+      "value": 0.1622387,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676592000000,
+      "value": 0.16220212,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676678400000,
+      "value": 0.16221171,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676764800000,
+      "value": 0.1621396,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676851200000,
+      "value": 0.16225419,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1676937600000,
+      "value": 0.1621561,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677024000000,
+      "value": 0.16208257,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677110400000,
+      "value": 0.16203494,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677196800000,
+      "value": 0.16221328,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677283200000,
+      "value": 0.16237022,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677369600000,
+      "value": 0.16241824,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677456000000,
+      "value": 0.16237088,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677542400000,
+      "value": 0.1624412,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677628800000,
+      "value": 0.16259621,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677715200000,
+      "value": 0.16271552,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677801600000,
+      "value": 0.16255679,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677888000000,
+      "value": 0.16258538,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1677974400000,
+      "value": 0.1626963,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678060800000,
+      "value": 0.16290868,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678147200000,
+      "value": 0.16275522,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678233600000,
+      "value": 0.16249414,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678320000000,
+      "value": 0.16216468,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678406400000,
+      "value": 0.16175984,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678492800000,
+      "value": 0.1611053,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678579200000,
+      "value": 0.16109125,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678665600000,
+      "value": 0.16247248,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678752000000,
+      "value": 0.16324255,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678838400000,
+      "value": 0.16320281,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1678924800000,
+      "value": 0.16322998,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679011200000,
+      "value": 0.16422355,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679097600000,
+      "value": 0.16443164,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679184000000,
+      "value": 0.16488715,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679270400000,
+      "value": 0.16482233,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679356800000,
+      "value": 0.1647447,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679443200000,
+      "value": 0.16402251,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679529600000,
+      "value": 0.16414541,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679616000000,
+      "value": 0.16425234,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679702400000,
+      "value": 0.16419486,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679788800000,
+      "value": 0.16416241,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679875200000,
+      "value": 0.16409971,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1679961600000,
+      "value": 0.16389908,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680048000000,
+      "value": 0.16387232,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680134400000,
+      "value": 0.16385697,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680220800000,
+      "value": 0.16404899,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680307200000,
+      "value": 0.1640225,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680393600000,
+      "value": 0.16406038,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680480000000,
+      "value": 0.16423975,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680566400000,
+      "value": 0.16416024,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680652800000,
+      "value": 0.16422224,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680739200000,
+      "value": 0.1642749,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680825600000,
+      "value": 0.16429346,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680912000000,
+      "value": 0.16428766,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1680998400000,
+      "value": 0.16431822,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681084800000,
+      "value": 0.16439605,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681171200000,
+      "value": 0.164428,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681257600000,
+      "value": 0.16499667,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681344000000,
+      "value": 0.1647512,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681430400000,
+      "value": 0.16467637,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681516800000,
+      "value": 0.16463,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681603200000,
+      "value": 0.16475219,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681689600000,
+      "value": 0.16492774,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681776000000,
+      "value": 0.16501428,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681862400000,
+      "value": 0.16524499,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1681948800000,
+      "value": 0.16549312,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682035200000,
+      "value": 0.16573406,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682121600000,
+      "value": 0.16572314,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682208000000,
+      "value": 0.16568349,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682294400000,
+      "value": 0.16567891,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682380800000,
+      "value": 0.16574988,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682467200000,
+      "value": 0.16590814,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682553600000,
+      "value": 0.16590387,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682640000000,
+      "value": 0.16587064,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682726400000,
+      "value": 0.16585653,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682812800000,
+      "value": 0.16590482,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682899200000,
+      "value": 0.16622759,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1682985600000,
+      "value": 0.16590893,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683072000000,
+      "value": 0.16591056,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683158400000,
+      "value": 0.16594577,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683244800000,
+      "value": 0.1656792,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683331200000,
+      "value": 0.16565493,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683417600000,
+      "value": 0.16557446,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683504000000,
+      "value": 0.1654496,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683590400000,
+      "value": 0.16553944,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683676800000,
+      "value": 0.16546877,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683763200000,
+      "value": 0.16641514,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683849600000,
+      "value": 0.16621168,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1683936000000,
+      "value": 0.16619305,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684022400000,
+      "value": 0.1662039,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684108800000,
+      "value": 0.16514498,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684195200000,
+      "value": 0.16514422,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684281600000,
+      "value": 0.16514717,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684368000000,
+      "value": 0.16565631,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684454400000,
+      "value": 0.16579026,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684540800000,
+      "value": 0.16580417,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684627200000,
+      "value": 0.16584567,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684713600000,
+      "value": 0.16590263,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684800000000,
+      "value": 0.1659869,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684886400000,
+      "value": 0.16594808,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1684972800000,
+      "value": 0.16492977,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685059200000,
+      "value": 0.16476949,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685145600000,
+      "value": 0.16482194,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685232000000,
+      "value": 0.16488402,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685318400000,
+      "value": 0.16487266,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685404800000,
+      "value": 0.16492938,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685491200000,
+      "value": 0.16530366,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685577600000,
+      "value": 0.16544329,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685664000000,
+      "value": 0.16514609,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685750400000,
+      "value": 0.16533362,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685836800000,
+      "value": 0.16538424,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1685923200000,
+      "value": 0.16508181,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686009600000,
+      "value": 0.16473395,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686096000000,
+      "value": 0.16425127,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686182400000,
+      "value": 0.16409267,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686268800000,
+      "value": 0.16409824,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686355200000,
+      "value": 0.1639958,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686441600000,
+      "value": 0.16381325,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686528000000,
+      "value": 0.16361903,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686614400000,
+      "value": 0.16390666,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686700800000,
+      "value": 0.1641519,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686787200000,
+      "value": 0.16384987,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686873600000,
+      "value": 0.16374146,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1686960000000,
+      "value": 0.16366554,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687046400000,
+      "value": 0.1637168,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687132800000,
+      "value": 0.16373455,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687219200000,
+      "value": 0.16353113,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687305600000,
+      "value": 0.16353466,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687392000000,
+      "value": 0.1632413,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687478400000,
+      "value": 0.16314562,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687564800000,
+      "value": 0.16316319,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687651200000,
+      "value": 0.16319546,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687737600000,
+      "value": 0.16337633,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687824000000,
+      "value": 0.1634677,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687910400000,
+      "value": 0.16366067,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1687996800000,
+      "value": 0.1634888,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1688083200000,
+      "value": 0.16390218,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1688169600000,
+      "value": 0.16300052,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1688256000000,
+      "value": 0.16304425,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1688342400000,
+      "value": 0.16311334,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1688428800000,
+      "value": 0.16318203,
+      "last_modified": 1783126668011
+    },
+    {
+      "timestamp": 1688515200000,
+      "value": 0.1632851,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1688601600000,
+      "value": 0.16324594,
+      "last_modified": 1783213439053
+    },
+    {
+      "timestamp": 1688688000000,
+      "value": 0.16311329,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1688774400000,
+      "value": 0.16323847,
+      "last_modified": 1764981456453
+    },
+    {
+      "timestamp": 1688860800000,
+      "value": 0.16079965,
+      "last_modified": 1783558673139
+    },
+    {
+      "timestamp": 1688947200000,
+      "value": 0.16071942,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689033600000,
+      "value": 0.1606397,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689120000000,
+      "value": 0.16100208,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689206400000,
+      "value": 0.1607135,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689292800000,
+      "value": 0.16051242,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689379200000,
+      "value": 0.16039223,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689465600000,
+      "value": 0.16045159,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689552000000,
+      "value": 0.16059461,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689638400000,
+      "value": 0.16042078,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689724800000,
+      "value": 0.16023689,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689811200000,
+      "value": 0.16020137,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689897600000,
+      "value": 0.16025044,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1689984000000,
+      "value": 0.16020178,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690070400000,
+      "value": 0.16022731,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690156800000,
+      "value": 0.16017601,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690243200000,
+      "value": 0.16018449,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690329600000,
+      "value": 0.16016303,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690416000000,
+      "value": 0.16051939,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690502400000,
+      "value": 0.16055548,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690588800000,
+      "value": 0.16061737,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690675200000,
+      "value": 0.16062036,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690761600000,
+      "value": 0.16061016,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690848000000,
+      "value": 0.16074155,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1690934400000,
+      "value": 0.16046399,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691020800000,
+      "value": 0.16042341,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691107200000,
+      "value": 0.16022615,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691193600000,
+      "value": 0.16039116,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691280000000,
+      "value": 0.16043934,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691366400000,
+      "value": 0.16068452,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691452800000,
+      "value": 0.16020135,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691539200000,
+      "value": 0.16029922,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691625600000,
+      "value": 0.16006582,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691712000000,
+      "value": 0.16022553,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691798400000,
+      "value": 0.16032111,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691884800000,
+      "value": 0.1603708,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1691971200000,
+      "value": 0.15992733,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692057600000,
+      "value": 0.15984004,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692144000000,
+      "value": 0.16009164,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692230400000,
+      "value": 0.16019534,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692316800000,
+      "value": 0.16009248,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692403200000,
+      "value": 0.15998848,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692489600000,
+      "value": 0.15996437,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692576000000,
+      "value": 0.15978604,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692662400000,
+      "value": 0.1595366,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692748800000,
+      "value": 0.15931401,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692835200000,
+      "value": 0.15928585,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1692921600000,
+      "value": 0.15907151,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693008000000,
+      "value": 0.15908779,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693094400000,
+      "value": 0.1591599,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693180800000,
+      "value": 0.15917516,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693267200000,
+      "value": 0.15919734,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693353600000,
+      "value": 0.15918883,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693440000000,
+      "value": 0.15932101,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693526400000,
+      "value": 0.16009827,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693612800000,
+      "value": 0.160045,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693699200000,
+      "value": 0.16000085,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693785600000,
+      "value": 0.15997798,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693872000000,
+      "value": 0.15994103,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1693958400000,
+      "value": 0.16019186,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694044800000,
+      "value": 0.16030256,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694131200000,
+      "value": 0.16001957,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694217600000,
+      "value": 0.16014461,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694304000000,
+      "value": 0.16012579,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694390400000,
+      "value": 0.15991333,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694476800000,
+      "value": 0.15973032,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694563200000,
+      "value": 0.15959724,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694649600000,
+      "value": 0.15963178,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694736000000,
+      "value": 0.15942476,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694822400000,
+      "value": 0.15911694,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694908800000,
+      "value": 0.15915104,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1694995200000,
+      "value": 0.15910723,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695081600000,
+      "value": 0.15902565,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695168000000,
+      "value": 0.1587477,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695254400000,
+      "value": 0.15874641,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695340800000,
+      "value": 0.15894474,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695427200000,
+      "value": 0.15894674,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695513600000,
+      "value": 0.15903325,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695600000000,
+      "value": 0.15900732,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695686400000,
+      "value": 0.15918638,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695772800000,
+      "value": 0.15924811,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695859200000,
+      "value": 0.15909117,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1695945600000,
+      "value": 0.15888741,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696032000000,
+      "value": 0.15911123,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696118400000,
+      "value": 0.15928204,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696204800000,
+      "value": 0.15956703,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696291200000,
+      "value": 0.15961924,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696377600000,
+      "value": 0.1598345,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696464000000,
+      "value": 0.15963157,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696550400000,
+      "value": 0.15938707,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696636800000,
+      "value": 0.15937912,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696723200000,
+      "value": 0.15936286,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696809600000,
+      "value": 0.15967969,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696896000000,
+      "value": 0.15953208,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1696982400000,
+      "value": 0.15968699,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697068800000,
+      "value": 0.15999769,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697155200000,
+      "value": 0.16015523,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697241600000,
+      "value": 0.16058219,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697328000000,
+      "value": 0.16054694,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697414400000,
+      "value": 0.16014891,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697500800000,
+      "value": 0.15981139,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697587200000,
+      "value": 0.15983684,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697673600000,
+      "value": 0.15937639,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697760000000,
+      "value": 0.1593795,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697846400000,
+      "value": 0.15944733,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1697932800000,
+      "value": 0.15948126,
+      "last_modified": 1783645008195
+    },
+    {
+      "timestamp": 1698019200000,
+      "value": 0.15978735,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698105600000,
+      "value": 0.15997401,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698192000000,
+      "value": 0.1601755,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698278400000,
+      "value": 0.16031193,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698364800000,
+      "value": 0.16030333,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698451200000,
+      "value": 0.16024053,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698537600000,
+      "value": 0.16034072,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698624000000,
+      "value": 0.1603669,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698710400000,
+      "value": 0.16038383,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698796800000,
+      "value": 0.16037199,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698883200000,
+      "value": 0.1609145,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1698969600000,
+      "value": 0.16048689,
+      "last_modified": 1792716769216
+    },
+    {
+      "timestamp": 1699056000000,
+      "value": 0.16059825,
+      "last_modified": 1793752436774
+    },
+    {
+      "timestamp": 1699142400000,
+      "value": 0.16067807,
+      "last_modified": 1793752436774
+    },
+    {
+      "timestamp": 1699228800000,
+      "value": 0.16085599,
+      "last_modified": 1793752436774
+    },
+    {
+      "timestamp": 1699315200000,
+      "value": 0.16101528,
+      "last_modified": 1793752436774
+    },
+    {
+      "timestamp": 1699401600000,
+      "value": 0.16069636,
+      "last_modified": 1793752436774
+    },
+    {
+      "timestamp": 1699488000000,
+      "value": 0.16060653,
+      "last_modified": 1793752436774
+    },
+    {
+      "timestamp": 1699574400000,
+      "value": 0.16231036,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1699660800000,
+      "value": 0.16239895,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1699747200000,
+      "value": 0.16243133,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1699833600000,
+      "value": 0.16247597,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1699920000000,
+      "value": 0.16290423,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1700006400000,
+      "value": 0.16298052,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1700092800000,
+      "value": 0.16308333,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1700179200000,
+      "value": 0.16288564,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1700265600000,
+      "value": 0.16296221,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1700352000000,
+      "value": 0.16302884,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1700438400000,
+      "value": 0.16288813,
+      "last_modified": 1794276421820
+    },
+    {
+      "timestamp": 1700524800000,
+      "value": 0.16294318,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1700611200000,
+      "value": 0.16229629,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1700697600000,
+      "value": 0.16231645,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1700784000000,
+      "value": 0.16212912,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1700870400000,
+      "value": 0.16193466,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1700956800000,
+      "value": 0.16177652,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701043200000,
+      "value": 0.16151418,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701129600000,
+      "value": 0.16114127,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701216000000,
+      "value": 0.16101611,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701302400000,
+      "value": 0.16100273,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701388800000,
+      "value": 0.16109397,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701475200000,
+      "value": 0.16099479,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701561600000,
+      "value": 0.16106601,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701648000000,
+      "value": 0.16140267,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701734400000,
+      "value": 0.16111765,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701820800000,
+      "value": 0.16161404,
+      "last_modified": 1795221203564
+    },
+    {
+      "timestamp": 1701907200000,
+      "value": 0.16199333,
+      "last_modified": 1796603761352
+    },
+    {
+      "timestamp": 1701993600000,
+      "value": 0.16230065,
+      "last_modified": 1796603761352
+    },
+    {
+      "timestamp": 1702080000000,
+      "value": 0.16253793,
+      "last_modified": 1796603761352
+    },
+    {
+      "timestamp": 1702166400000,
+      "value": 0.16263951,
+      "last_modified": 1796603761352
+    },
+    {
+      "timestamp": 1702252800000,
+      "value": 0.1631231,
+      "last_modified": 1796603761352
+    },
+    {
+      "timestamp": 1702339200000,
+      "value": 0.16309581,
+      "last_modified": 1796603761352
+    },
+    {
+      "timestamp": 1702425600000,
+      "value": 0.16317218,
+      "last_modified": 1796603761352
+    },
+    {
+      "timestamp": 1702512000000,
+      "value": 0.1631706,
+      "last_modified": 1796603761352
+    },
+    {
+      "timestamp": 1702598400000,
+      "value": 0.16327849,
+      "last_modified": 1797295131758
+    },
+    {
+      "timestamp": 1702684800000,
+      "value": 0.1629856,
+      "last_modified": 1797295131758
+    },
+    {
+      "timestamp": 1702771200000,
+      "value": 0.16319479,
+      "last_modified": 1797295131758
+    },
+    {
+      "timestamp": 1702857600000,
+      "value": 0.16342628,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1702944000000,
+      "value": 0.16341824,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703030400000,
+      "value": 0.16334579,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703116800000,
+      "value": 0.1632491,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703203200000,
+      "value": 0.16350531,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703289600000,
+      "value": 0.16352871,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703376000000,
+      "value": 0.16304967,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703462400000,
+      "value": 0.16308759,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703548800000,
+      "value": 0.1631014,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703635200000,
+      "value": 0.16342268,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703721600000,
+      "value": 0.16347206,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703808000000,
+      "value": 0.16336037,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703894400000,
+      "value": 0.16315815,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1703980800000,
+      "value": 0.16294011,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704067200000,
+      "value": 0.16300362,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704153600000,
+      "value": 0.16270444,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704240000000,
+      "value": 0.16298133,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704326400000,
+      "value": 0.1630966,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704412800000,
+      "value": 0.16307108,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704499200000,
+      "value": 0.16320161,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704585600000,
+      "value": 0.16291952,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704672000000,
+      "value": 0.16359835,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704758400000,
+      "value": 0.16380739,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704844800000,
+      "value": 0.16439019,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1704931200000,
+      "value": 0.16468494,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705017600000,
+      "value": 0.16495756,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705104000000,
+      "value": 0.16486072,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705190400000,
+      "value": 0.16484213,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705276800000,
+      "value": 0.16500557,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705363200000,
+      "value": 0.16456677,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705449600000,
+      "value": 0.16442566,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705536000000,
+      "value": 0.16428944,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705622400000,
+      "value": 0.16448069,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705708800000,
+      "value": 0.16454113,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705795200000,
+      "value": 0.16447492,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705881600000,
+      "value": 0.16464643,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1705968000000,
+      "value": 0.1646728,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706054400000,
+      "value": 0.1648959,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706140800000,
+      "value": 0.16527806,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706227200000,
+      "value": 0.16508139,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706313600000,
+      "value": 0.16502396,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706400000000,
+      "value": 0.16504214,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706486400000,
+      "value": 0.16508981,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706572800000,
+      "value": 0.16462135,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706659200000,
+      "value": 0.16546157,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706745600000,
+      "value": 0.1651779,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706832000000,
+      "value": 0.16487862,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1706918400000,
+      "value": 0.16481383,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707004800000,
+      "value": 0.16491846,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707091200000,
+      "value": 0.16485121,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707177600000,
+      "value": 0.16474172,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707264000000,
+      "value": 0.16451398,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707350400000,
+      "value": 0.16447172,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707436800000,
+      "value": 0.16447629,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707523200000,
+      "value": 0.16440667,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707609600000,
+      "value": 0.16459939,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707696000000,
+      "value": 0.16488593,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707782400000,
+      "value": 0.16462849,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707868800000,
+      "value": 0.16409775,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1707955200000,
+      "value": 0.16406844,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708041600000,
+      "value": 0.16385234,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708128000000,
+      "value": 0.16397415,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708214400000,
+      "value": 0.16409511,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708300800000,
+      "value": 0.16352059,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708387200000,
+      "value": 0.16350726,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708473600000,
+      "value": 0.16362189,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708560000000,
+      "value": 0.16388743,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708646400000,
+      "value": 0.16359773,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708732800000,
+      "value": 0.16358715,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708819200000,
+      "value": 0.16363905,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708905600000,
+      "value": 0.16354286,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1708992000000,
+      "value": 0.1633029,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709078400000,
+      "value": 0.16379385,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709164800000,
+      "value": 0.16417439,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709251200000,
+      "value": 0.16353024,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709337600000,
+      "value": 0.16360495,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709424000000,
+      "value": 0.16368984,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709510400000,
+      "value": 0.16397051,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709596800000,
+      "value": 0.16465444,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709683200000,
+      "value": 0.16420059,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709769600000,
+      "value": 0.16430186,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709856000000,
+      "value": 0.16413913,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1709942400000,
+      "value": 0.16412797,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710028800000,
+      "value": 0.16430219,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710115200000,
+      "value": 0.16489644,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710201600000,
+      "value": 0.16522876,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710288000000,
+      "value": 0.16518467,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710374400000,
+      "value": 0.16446348,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710460800000,
+      "value": 0.16410676,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710547200000,
+      "value": 0.16425819,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710633600000,
+      "value": 0.16413862,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710720000000,
+      "value": 0.16413526,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710806400000,
+      "value": 0.16470364,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710892800000,
+      "value": 0.16428255,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1710979200000,
+      "value": 0.16437058,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711065600000,
+      "value": 0.16410171,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711152000000,
+      "value": 0.16380326,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711238400000,
+      "value": 0.16361856,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711324800000,
+      "value": 0.16349159,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711411200000,
+      "value": 0.16331277,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711497600000,
+      "value": 0.16353901,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711584000000,
+      "value": 0.16312716,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711670400000,
+      "value": 0.16292622,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711756800000,
+      "value": 0.16301541,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711843200000,
+      "value": 0.16303506,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1711929600000,
+      "value": 0.16269128,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712016000000,
+      "value": 0.16271082,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712102400000,
+      "value": 0.16278816,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712188800000,
+      "value": 0.16232184,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712275200000,
+      "value": 0.16250531,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712361600000,
+      "value": 0.16247198,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712448000000,
+      "value": 0.16250659,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712534400000,
+      "value": 0.16270587,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712620800000,
+      "value": 0.16304353,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712707200000,
+      "value": 0.16272631,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712793600000,
+      "value": 0.16273049,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712880000000,
+      "value": 0.16265011,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1712966400000,
+      "value": 0.16266209,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713052800000,
+      "value": 0.16271429,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713139200000,
+      "value": 0.16255495,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713225600000,
+      "value": 0.16270412,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713312000000,
+      "value": 0.16294806,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713398400000,
+      "value": 0.16249486,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713484800000,
+      "value": 0.16254982,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713571200000,
+      "value": 0.16247501,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713657600000,
+      "value": 0.16254014,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713744000000,
+      "value": 0.16252338,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713830400000,
+      "value": 0.16268259,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1713916800000,
+      "value": 0.16294931,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714003200000,
+      "value": 0.1630655,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714089600000,
+      "value": 0.16275229,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714176000000,
+      "value": 0.16273609,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714262400000,
+      "value": 0.16294512,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714348800000,
+      "value": 0.16323092,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714435200000,
+      "value": 0.16363595,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714521600000,
+      "value": 0.16386756,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714608000000,
+      "value": 0.16395591,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714694400000,
+      "value": 0.16414406,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714780800000,
+      "value": 0.16390371,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714867200000,
+      "value": 0.16402045,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1714953600000,
+      "value": 0.16386738,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715040000000,
+      "value": 0.16379398,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715126400000,
+      "value": 0.16383118,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715212800000,
+      "value": 0.1636882,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715299200000,
+      "value": 0.1637704,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715385600000,
+      "value": 0.16374808,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715472000000,
+      "value": 0.16376626,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715558400000,
+      "value": 0.16397065,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715644800000,
+      "value": 0.16383848,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715731200000,
+      "value": 0.16378458,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715817600000,
+      "value": 0.16380665,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715904000000,
+      "value": 0.16331387,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1715990400000,
+      "value": 0.16324378,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716076800000,
+      "value": 0.16321893,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716163200000,
+      "value": 0.16309902,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716249600000,
+      "value": 0.163588,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716336000000,
+      "value": 0.16368438,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716422400000,
+      "value": 0.16379425,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716508800000,
+      "value": 0.16369934,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716595200000,
+      "value": 0.16369569,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716681600000,
+      "value": 0.16371524,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716768000000,
+      "value": 0.16370543,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716854400000,
+      "value": 0.16106922,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1716940800000,
+      "value": 0.16127726,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717027200000,
+      "value": 0.16107136,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717113600000,
+      "value": 0.16102467,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717200000000,
+      "value": 0.1611687,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717286400000,
+      "value": 0.161114,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717372800000,
+      "value": 0.16095717,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717459200000,
+      "value": 0.16076574,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717545600000,
+      "value": 0.16056101,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717632000000,
+      "value": 0.16046875,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717718400000,
+      "value": 0.16035489,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717804800000,
+      "value": 0.16053829,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717891200000,
+      "value": 0.16052529,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1717977600000,
+      "value": 0.16049404,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718064000000,
+      "value": 0.16039329,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718150400000,
+      "value": 0.16014386,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718236800000,
+      "value": 0.15966742,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718323200000,
+      "value": 0.15974959,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718409600000,
+      "value": 0.1597922,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718496000000,
+      "value": 0.15980103,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718582400000,
+      "value": 0.15994001,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718668800000,
+      "value": 0.15987189,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718755200000,
+      "value": 0.15956957,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718841600000,
+      "value": 0.15958797,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1718928000000,
+      "value": 0.15969753,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719014400000,
+      "value": 0.15960986,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719100800000,
+      "value": 0.15967725,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719187200000,
+      "value": 0.15977653,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719273600000,
+      "value": 0.15953531,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719360000000,
+      "value": 0.1597946,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719446400000,
+      "value": 0.16040206,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719532800000,
+      "value": 0.16036027,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719619200000,
+      "value": 0.16044025,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719705600000,
+      "value": 0.16049079,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719792000000,
+      "value": 0.16054857,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719878400000,
+      "value": 0.16047748,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1719964800000,
+      "value": 0.16061185,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720051200000,
+      "value": 0.16105091,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720137600000,
+      "value": 0.15870721,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720224000000,
+      "value": 0.15877754,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720310400000,
+      "value": 0.15891718,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720396800000,
+      "value": 0.15930533,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720483200000,
+      "value": 0.15922931,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720569600000,
+      "value": 0.15915772,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720656000000,
+      "value": 0.15949155,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720742400000,
+      "value": 0.15954998,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720828800000,
+      "value": 0.15966076,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1720915200000,
+      "value": 0.15966161,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721001600000,
+      "value": 0.15957931,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721088000000,
+      "value": 0.16175368,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721174400000,
+      "value": 0.1617746,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721260800000,
+      "value": 0.16172816,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721347200000,
+      "value": 0.16159963,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721433600000,
+      "value": 0.16169481,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721520000000,
+      "value": 0.16169516,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721606400000,
+      "value": 0.1615782,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721692800000,
+      "value": 0.16110962,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721779200000,
+      "value": 0.16075249,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721865600000,
+      "value": 0.16106294,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1721952000000,
+      "value": 0.16089734,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722038400000,
+      "value": 0.16105388,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722124800000,
+      "value": 0.16112069,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722211200000,
+      "value": 0.16077883,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722297600000,
+      "value": 0.16211745,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722384000000,
+      "value": 0.16071243,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722470400000,
+      "value": 0.16060308,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722556800000,
+      "value": 0.16064909,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722643200000,
+      "value": 0.16061574,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722729600000,
+      "value": 0.16060516,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722816000000,
+      "value": 0.16105511,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722902400000,
+      "value": 0.1611911,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1722988800000,
+      "value": 0.16114963,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723075200000,
+      "value": 0.16115184,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723161600000,
+      "value": 0.16127674,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723248000000,
+      "value": 0.16124697,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723334400000,
+      "value": 0.16125887,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723420800000,
+      "value": 0.16125974,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723507200000,
+      "value": 0.16128777,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723593600000,
+      "value": 0.16130811,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723680000000,
+      "value": 0.16108533,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723766400000,
+      "value": 0.16062861,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723852800000,
+      "value": 0.16062189,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1723939200000,
+      "value": 0.16064975,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724025600000,
+      "value": 0.16058975,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724112000000,
+      "value": 0.16070251,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724198400000,
+      "value": 0.16076287,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724284800000,
+      "value": 0.16069702,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724371200000,
+      "value": 0.16031185,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724457600000,
+      "value": 0.16042674,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724544000000,
+      "value": 0.16047756,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724630400000,
+      "value": 0.16037871,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724716800000,
+      "value": 0.1606206,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724803200000,
+      "value": 0.16056496,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724889600000,
+      "value": 0.16008807,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1724976000000,
+      "value": 0.1602509,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725062400000,
+      "value": 0.16021838,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725148800000,
+      "value": 0.16023378,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725235200000,
+      "value": 0.16032229,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725321600000,
+      "value": 0.15998835,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725408000000,
+      "value": 0.16009885,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725494400000,
+      "value": 0.16029056,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725580800000,
+      "value": 0.16040605,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725667200000,
+      "value": 0.16035198,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725753600000,
+      "value": 0.16031345,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725840000000,
+      "value": 0.16010677,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1725926400000,
+      "value": 0.15938645,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726012800000,
+      "value": 0.1591468,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726099200000,
+      "value": 0.15923525,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726185600000,
+      "value": 0.15914309,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726272000000,
+      "value": 0.15898386,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726358400000,
+      "value": 0.15905363,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726444800000,
+      "value": 0.15917523,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726531200000,
+      "value": 0.15920617,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726617600000,
+      "value": 0.15905635,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726704000000,
+      "value": 0.15890111,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726790400000,
+      "value": 0.15893964,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726876800000,
+      "value": 0.15906091,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1726963200000,
+      "value": 0.15917809,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727049600000,
+      "value": 0.15938241,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727136000000,
+      "value": 0.15913198,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727222400000,
+      "value": 0.15903895,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727308800000,
+      "value": 0.1589393,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727395200000,
+      "value": 0.15850216,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727481600000,
+      "value": 0.15850576,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727568000000,
+      "value": 0.15859129,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727654400000,
+      "value": 0.15863776,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727740800000,
+      "value": 0.15910398,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727827200000,
+      "value": 0.15921931,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1727913600000,
+      "value": 0.15927905,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728000000000,
+      "value": 0.15929175,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728086400000,
+      "value": 0.15923111,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728172800000,
+      "value": 0.15915241,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728259200000,
+      "value": 0.1590794,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728345600000,
+      "value": 0.15888632,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728432000000,
+      "value": 0.15906795,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728518400000,
+      "value": 0.15906933,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728604800000,
+      "value": 0.1589549,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728691200000,
+      "value": 0.15891907,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728777600000,
+      "value": 0.15891666,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728864000000,
+      "value": 0.15908677,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1728950400000,
+      "value": 0.15891255,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729036800000,
+      "value": 0.15915133,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729123200000,
+      "value": 0.15890047,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729209600000,
+      "value": 0.15876259,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729296000000,
+      "value": 0.15872703,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729382400000,
+      "value": 0.15878634,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729468800000,
+      "value": 0.15889278,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729555200000,
+      "value": 0.15885151,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729641600000,
+      "value": 0.15892757,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729728000000,
+      "value": 0.15885275,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729814400000,
+      "value": 0.15904304,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729900800000,
+      "value": 0.15915602,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1729987200000,
+      "value": 0.15915533,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730073600000,
+      "value": 0.15893773,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730160000000,
+      "value": 0.15900589,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730246400000,
+      "value": 0.1587443,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730332800000,
+      "value": 0.1590066,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730419200000,
+      "value": 0.15911517,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730505600000,
+      "value": 0.15910523,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730592000000,
+      "value": 0.15919196,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730678400000,
+      "value": 0.15968502,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730764800000,
+      "value": 0.16017943,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730851200000,
+      "value": 0.15949003,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1730937600000,
+      "value": 0.15918355,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731024000000,
+      "value": 0.15808866,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731110400000,
+      "value": 0.15805576,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731196800000,
+      "value": 0.15821359,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731283200000,
+      "value": 0.15847333,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731369600000,
+      "value": 0.15862935,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731456000000,
+      "value": 0.15864958,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731542400000,
+      "value": 0.15840061,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731628800000,
+      "value": 0.15815401,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731715200000,
+      "value": 0.15818938,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731801600000,
+      "value": 0.15872046,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731888000000,
+      "value": 0.1589211,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1731974400000,
+      "value": 0.1584859,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732060800000,
+      "value": 0.1576055,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732147200000,
+      "value": 0.15769013,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732233600000,
+      "value": 0.15799308,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732320000000,
+      "value": 0.15794512,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732406400000,
+      "value": 0.15795937,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732492800000,
+      "value": 0.15830899,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732579200000,
+      "value": 0.15788172,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732665600000,
+      "value": 0.15730213,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732752000000,
+      "value": 0.15663851,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732838400000,
+      "value": 0.1565381,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1732924800000,
+      "value": 0.15663606,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733011200000,
+      "value": 0.15645202,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733097600000,
+      "value": 0.15609932,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733184000000,
+      "value": 0.15596416,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733270400000,
+      "value": 0.15553587,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733356800000,
+      "value": 0.15418238,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733443200000,
+      "value": 0.15443102,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733529600000,
+      "value": 0.15458452,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733616000000,
+      "value": 0.15452402,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733702400000,
+      "value": 0.15394882,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733788800000,
+      "value": 0.15388194,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733875200000,
+      "value": 0.15384592,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1733961600000,
+      "value": 0.15359334,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734048000000,
+      "value": 0.15288494,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734134400000,
+      "value": 0.1529141,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734220800000,
+      "value": 0.15301548,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734307200000,
+      "value": 0.15280139,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734393600000,
+      "value": 0.15255712,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734480000000,
+      "value": 0.15237055,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734566400000,
+      "value": 0.15260843,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734652800000,
+      "value": 0.15283296,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734739200000,
+      "value": 0.1527906,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734825600000,
+      "value": 0.15287825,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734912000000,
+      "value": 0.15314701,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1734998400000,
+      "value": 0.15320888,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735084800000,
+      "value": 0.15325404,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735171200000,
+      "value": 0.15270486,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735257600000,
+      "value": 0.15239185,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735344000000,
+      "value": 0.15228547,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735430400000,
+      "value": 0.1520377,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735516800000,
+      "value": 0.15216098,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735603200000,
+      "value": 0.15201272,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735689600000,
+      "value": 0.15213001,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735776000000,
+      "value": 0.1522035,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735862400000,
+      "value": 0.15230739,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1735948800000,
+      "value": 0.15223691,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736035200000,
+      "value": 0.15225457,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736121600000,
+      "value": 0.15196382,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736208000000,
+      "value": 0.15157453,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736294400000,
+      "value": 0.15185103,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736380800000,
+      "value": 0.15200172,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736467200000,
+      "value": 0.15204369,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736553600000,
+      "value": 0.15206982,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736640000000,
+      "value": 0.15217367,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736726400000,
+      "value": 0.15229403,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736812800000,
+      "value": 0.15251891,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736899200000,
+      "value": 0.15270735,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1736985600000,
+      "value": 0.15254279,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737072000000,
+      "value": 0.15180483,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737158400000,
+      "value": 0.1518595,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737244800000,
+      "value": 0.15215544,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737331200000,
+      "value": 0.15249201,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737417600000,
+      "value": 0.15229432,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737504000000,
+      "value": 0.15220547,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737590400000,
+      "value": 0.15203785,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737676800000,
+      "value": 0.15196822,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737763200000,
+      "value": 0.15197161,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737849600000,
+      "value": 0.15205582,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1737936000000,
+      "value": 0.15185932,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738022400000,
+      "value": 0.15192943,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738108800000,
+      "value": 0.15196506,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738195200000,
+      "value": 0.15200122,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738281600000,
+      "value": 0.1517883,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738368000000,
+      "value": 0.15175791,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738454400000,
+      "value": 0.15198953,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738540800000,
+      "value": 0.15263204,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738627200000,
+      "value": 0.15252141,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738713600000,
+      "value": 0.15228336,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738800000000,
+      "value": 0.15202305,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738886400000,
+      "value": 0.15231676,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1738972800000,
+      "value": 0.15236501,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739059200000,
+      "value": 0.15258293,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739145600000,
+      "value": 0.15246977,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739232000000,
+      "value": 0.15269539,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739318400000,
+      "value": 0.15274457,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739404800000,
+      "value": 0.1528772,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739491200000,
+      "value": 0.15297939,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739577600000,
+      "value": 0.15292707,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739664000000,
+      "value": 0.15292228,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739750400000,
+      "value": 0.15294685,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739836800000,
+      "value": 0.15313011,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1739923200000,
+      "value": 0.15319711,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740009600000,
+      "value": 0.15295392,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740096000000,
+      "value": 0.15289697,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740182400000,
+      "value": 0.15240837,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740268800000,
+      "value": 0.15229018,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740355200000,
+      "value": 0.15241234,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740441600000,
+      "value": 0.1531361,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740528000000,
+      "value": 0.15369663,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740614400000,
+      "value": 0.15359902,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740700800000,
+      "value": 0.15411262,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740787200000,
+      "value": 0.15402863,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740873600000,
+      "value": 0.15379909,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1740960000000,
+      "value": 0.15370196,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741046400000,
+      "value": 0.15375037,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741132800000,
+      "value": 0.15385274,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741219200000,
+      "value": 0.15383491,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741305600000,
+      "value": 0.1540462,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741392000000,
+      "value": 0.1540009,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741478400000,
+      "value": 0.15411674,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741564800000,
+      "value": 0.15430191,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741651200000,
+      "value": 0.15438013,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741737600000,
+      "value": 0.15445998,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741824000000,
+      "value": 0.1544731,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741910400000,
+      "value": 0.15451762,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1741996800000,
+      "value": 0.15444688,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742083200000,
+      "value": 0.15444278,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742169600000,
+      "value": 0.15435181,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742256000000,
+      "value": 0.15446965,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742342400000,
+      "value": 0.15409599,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742428800000,
+      "value": 0.15434466,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742515200000,
+      "value": 0.1541526,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742601600000,
+      "value": 0.15412088,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742688000000,
+      "value": 0.15411186,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742774400000,
+      "value": 0.15382632,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742860800000,
+      "value": 0.15339691,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1742947200000,
+      "value": 0.15359835,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743033600000,
+      "value": 0.15342251,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743120000000,
+      "value": 0.15336036,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743206400000,
+      "value": 0.15336384,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743292800000,
+      "value": 0.15355705,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743379200000,
+      "value": 0.15356546,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743465600000,
+      "value": 0.15345059,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743552000000,
+      "value": 0.15335564,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743638400000,
+      "value": 0.1531651,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743724800000,
+      "value": 0.1532122,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743811200000,
+      "value": 0.15329542,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743897600000,
+      "value": 0.15360393,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1743984000000,
+      "value": 0.15382928,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744070400000,
+      "value": 0.15400955,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744156800000,
+      "value": 0.15391812,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744243200000,
+      "value": 0.15391223,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744329600000,
+      "value": 0.15393886,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744416000000,
+      "value": 0.15391587,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744502400000,
+      "value": 0.15397554,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744588800000,
+      "value": 0.15384174,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744675200000,
+      "value": 0.1536647,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744761600000,
+      "value": 0.15345711,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744848000000,
+      "value": 0.15343912,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1744934400000,
+      "value": 0.1533774,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745020800000,
+      "value": 0.15340838,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745107200000,
+      "value": 0.15346218,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745193600000,
+      "value": 0.15330491,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745280000000,
+      "value": 0.15322021,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745366400000,
+      "value": 0.15313906,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745452800000,
+      "value": 0.15278005,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745539200000,
+      "value": 0.15245866,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745625600000,
+      "value": 0.15256339,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745712000000,
+      "value": 0.15263145,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745798400000,
+      "value": 0.15254616,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745884800000,
+      "value": 0.1524648,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1745971200000,
+      "value": 0.15235487,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746057600000,
+      "value": 0.15248587,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746144000000,
+      "value": 0.15218395,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746230400000,
+      "value": 0.15222913,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746316800000,
+      "value": 0.15226339,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746403200000,
+      "value": 0.1521156,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746489600000,
+      "value": 0.15188169,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746576000000,
+      "value": 0.15183464,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746662400000,
+      "value": 0.1519114,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746748800000,
+      "value": 0.15160902,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746835200000,
+      "value": 0.15146659,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1746921600000,
+      "value": 0.15147635,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747008000000,
+      "value": 0.15139754,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747094400000,
+      "value": 0.1513552,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747180800000,
+      "value": 0.1515081,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747267200000,
+      "value": 0.15098671,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747353600000,
+      "value": 0.15098117,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747440000000,
+      "value": 0.15091528,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747526400000,
+      "value": 0.15102295,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747612800000,
+      "value": 0.15092505,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747699200000,
+      "value": 0.15079573,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747785600000,
+      "value": 0.1506254,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747872000000,
+      "value": 0.15094399,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1747958400000,
+      "value": 0.150789,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748044800000,
+      "value": 0.15067079,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748131200000,
+      "value": 0.15065589,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748217600000,
+      "value": 0.15066342,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748304000000,
+      "value": 0.15068812,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748390400000,
+      "value": 0.1507142,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748476800000,
+      "value": 0.15040142,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748563200000,
+      "value": 0.15054334,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748649600000,
+      "value": 0.15059374,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748736000000,
+      "value": 0.15065401,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748822400000,
+      "value": 0.14978214,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748908800000,
+      "value": 0.14913503,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1748995200000,
+      "value": 0.1492149,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749081600000,
+      "value": 0.14921424,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749168000000,
+      "value": 0.14906653,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749254400000,
+      "value": 0.14899532,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749340800000,
+      "value": 0.14907833,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749427200000,
+      "value": 0.14907226,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749513600000,
+      "value": 0.14908692,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749600000000,
+      "value": 0.14899724,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749686400000,
+      "value": 0.14886889,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749772800000,
+      "value": 0.14899703,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749859200000,
+      "value": 0.14896127,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1749945600000,
+      "value": 0.14898216,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750032000000,
+      "value": 0.14891999,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750118400000,
+      "value": 0.14881002,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750204800000,
+      "value": 0.14880342,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750291200000,
+      "value": 0.14870142,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750377600000,
+      "value": 0.14871495,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750464000000,
+      "value": 0.14881625,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750550400000,
+      "value": 0.14902974,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750636800000,
+      "value": 0.1487712,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750723200000,
+      "value": 0.14870429,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750809600000,
+      "value": 0.148553,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750896000000,
+      "value": 0.14832169,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1750982400000,
+      "value": 0.14790872,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751068800000,
+      "value": 0.14791658,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751155200000,
+      "value": 0.14793995,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751241600000,
+      "value": 0.14771038,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751328000000,
+      "value": 0.14773398,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751414400000,
+      "value": 0.14758171,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751500800000,
+      "value": 0.14749308,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751587200000,
+      "value": 0.14750289,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751673600000,
+      "value": 0.14748872,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751760000000,
+      "value": 0.14745868,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751846400000,
+      "value": 0.14723389,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1751932800000,
+      "value": 0.14705143,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752019200000,
+      "value": 0.14697686,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752105600000,
+      "value": 0.14693987,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752192000000,
+      "value": 0.14684034,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752278400000,
+      "value": 0.14690235,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752364800000,
+      "value": 0.14705827,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752451200000,
+      "value": 0.147278,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752537600000,
+      "value": 0.14831079,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752624000000,
+      "value": 0.1479688,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752710400000,
+      "value": 0.14765713,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752796800000,
+      "value": 0.147612,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752883200000,
+      "value": 0.14751749,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1752969600000,
+      "value": 0.14756332,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753056000000,
+      "value": 0.14754304,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753142400000,
+      "value": 0.14747394,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753228800000,
+      "value": 0.14724452,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753315200000,
+      "value": 0.14750542,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753401600000,
+      "value": 0.14850551,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753488000000,
+      "value": 0.14851001,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753574400000,
+      "value": 0.14855509,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753660800000,
+      "value": 0.14839517,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753747200000,
+      "value": 0.14788928,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753833600000,
+      "value": 0.14783705,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1753920000000,
+      "value": 0.14774417,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754006400000,
+      "value": 0.14851051,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754092800000,
+      "value": 0.14848598,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754179200000,
+      "value": 0.14848971,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754265600000,
+      "value": 0.14879946,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754352000000,
+      "value": 0.14882467,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754438400000,
+      "value": 0.14864626,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754524800000,
+      "value": 0.14849309,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754611200000,
+      "value": 0.14834969,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754697600000,
+      "value": 0.14840075,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754784000000,
+      "value": 0.14840559,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754870400000,
+      "value": 0.14876645,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1754956800000,
+      "value": 0.14870016,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755043200000,
+      "value": 0.14859696,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755129600000,
+      "value": 0.14864033,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755216000000,
+      "value": 0.14856171,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755302400000,
+      "value": 0.14848847,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755388800000,
+      "value": 0.14853255,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755475200000,
+      "value": 0.14835234,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755561600000,
+      "value": 0.14848595,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755648000000,
+      "value": 0.14859826,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755734400000,
+      "value": 0.14853963,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755820800000,
+      "value": 0.14888614,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755907200000,
+      "value": 0.14891425,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1755993600000,
+      "value": 0.14934533,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756080000000,
+      "value": 0.14927003,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756166400000,
+      "value": 0.1495627,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756252800000,
+      "value": 0.14936516,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756339200000,
+      "value": 0.1493873,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756425600000,
+      "value": 0.14922941,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756512000000,
+      "value": 0.14937461,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756598400000,
+      "value": 0.14961336,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756684800000,
+      "value": 0.1497084,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756771200000,
+      "value": 0.14954175,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756857600000,
+      "value": 0.14948425,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1756944000000,
+      "value": 0.14954899,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757030400000,
+      "value": 0.14961508,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757116800000,
+      "value": 0.14960715,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757203200000,
+      "value": 0.1496351,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757289600000,
+      "value": 0.14964282,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757376000000,
+      "value": 0.14926435,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757462400000,
+      "value": 0.14932169,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757548800000,
+      "value": 0.14917678,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757635200000,
+      "value": 0.14904236,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757721600000,
+      "value": 0.14893462,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757808000000,
+      "value": 0.14873405,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757894400000,
+      "value": 0.14830501,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1757980800000,
+      "value": 0.1484091,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758067200000,
+      "value": 0.14829172,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758153600000,
+      "value": 0.14818045,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758240000000,
+      "value": 0.14782335,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758326400000,
+      "value": 0.14775402,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758412800000,
+      "value": 0.14767449,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758499200000,
+      "value": 0.14759,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758585600000,
+      "value": 0.14754295,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758672000000,
+      "value": 0.14756984,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758758400000,
+      "value": 0.14786875,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758844800000,
+      "value": 0.14787359,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1758931200000,
+      "value": 0.14780156,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759017600000,
+      "value": 0.14782104,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759104000000,
+      "value": 0.14803538,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759190400000,
+      "value": 0.14761816,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759276800000,
+      "value": 0.14749517,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759363200000,
+      "value": 0.14768971,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759449600000,
+      "value": 0.14725484,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759536000000,
+      "value": 0.14726202,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759622400000,
+      "value": 0.14755715,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759708800000,
+      "value": 0.14743203,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759795200000,
+      "value": 0.14723479,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759881600000,
+      "value": 0.14711135,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1759968000000,
+      "value": 0.14690955,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760054400000,
+      "value": 0.14696824,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760140800000,
+      "value": 0.14710114,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760227200000,
+      "value": 0.14694639,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760313600000,
+      "value": 0.14683305,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760400000000,
+      "value": 0.14680174,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760486400000,
+      "value": 0.14632547,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760572800000,
+      "value": 0.14652993,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760659200000,
+      "value": 0.14655558,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760745600000,
+      "value": 0.14662126,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760832000000,
+      "value": 0.14660857,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1760918400000,
+      "value": 0.14661048,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761004800000,
+      "value": 0.14669349,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761091200000,
+      "value": 0.14658161,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761177600000,
+      "value": 0.146782,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761264000000,
+      "value": 0.14667565,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761350400000,
+      "value": 0.14670344,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761436800000,
+      "value": 0.14652581,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761523200000,
+      "value": 0.14633145,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761609600000,
+      "value": 0.14610097,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761696000000,
+      "value": 0.14603113,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761782400000,
+      "value": 0.14632207,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761868800000,
+      "value": 0.1464931,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1761955200000,
+      "value": 0.14642289,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762041600000,
+      "value": 0.14649918,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762128000000,
+      "value": 0.14653504,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762214400000,
+      "value": 0.14682947,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762300800000,
+      "value": 0.14700283,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762387200000,
+      "value": 0.14708066,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762473600000,
+      "value": 0.14701189,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762560000000,
+      "value": 0.14696146,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762646400000,
+      "value": 0.14690434,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762732800000,
+      "value": 0.14712866,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762819200000,
+      "value": 0.14711226,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762905600000,
+      "value": 0.14687502,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1762992000000,
+      "value": 0.14693527,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763078400000,
+      "value": 0.14723471,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763164800000,
+      "value": 0.14729426,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763251200000,
+      "value": 0.14743883,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763337600000,
+      "value": 0.14778461,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763424000000,
+      "value": 0.14690957,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763510400000,
+      "value": 0.14653946,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763596800000,
+      "value": 0.14689377,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763683200000,
+      "value": 0.14733645,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763769600000,
+      "value": 0.14751894,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763856000000,
+      "value": 0.14734528,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1763942400000,
+      "value": 0.14727498,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764028800000,
+      "value": 0.14716396,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764115200000,
+      "value": 0.14712508,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764201600000,
+      "value": 0.14709739,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764288000000,
+      "value": 0.14711211,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764374400000,
+      "value": 0.14703691,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764460800000,
+      "value": 0.14695336,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764547200000,
+      "value": 0.14691917,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764633600000,
+      "value": 0.14672995,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764720000000,
+      "value": 0.14669568,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764806400000,
+      "value": 0.14648561,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764892800000,
+      "value": 0.1462706,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1764979200000,
+      "value": 0.1462767,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765065600000,
+      "value": 0.1462902,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765152000000,
+      "value": 0.14614736,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765238400000,
+      "value": 0.146022,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765324800000,
+      "value": 0.14602522,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765411200000,
+      "value": 0.14613063,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765497600000,
+      "value": 0.14583835,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765584000000,
+      "value": 0.14576704,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765670400000,
+      "value": 0.14583483,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765756800000,
+      "value": 0.14597238,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765843200000,
+      "value": 0.14604641,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1765929600000,
+      "value": 0.14634836,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766016000000,
+      "value": 0.14655037,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766102400000,
+      "value": 0.14654812,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766188800000,
+      "value": 0.14654246,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766275200000,
+      "value": 0.14651491,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766361600000,
+      "value": 0.14641865,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766448000000,
+      "value": 0.14637923,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766534400000,
+      "value": 0.14637087,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766620800000,
+      "value": 0.1463806,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766707200000,
+      "value": 0.1464057,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766793600000,
+      "value": 0.14640163,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766880000000,
+      "value": 0.14641599,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1766966400000,
+      "value": 0.14641166,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767052800000,
+      "value": 0.1462626,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767139200000,
+      "value": 0.14601751,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767225600000,
+      "value": 0.14604317,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767312000000,
+      "value": 0.14611691,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767398400000,
+      "value": 0.14615526,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767484800000,
+      "value": 0.14612466,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767571200000,
+      "value": 0.14583298,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767657600000,
+      "value": 0.14573635,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767744000000,
+      "value": 0.14590287,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767830400000,
+      "value": 0.14596871,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1767916800000,
+      "value": 0.14607282,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768003200000,
+      "value": 0.14607792,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768089600000,
+      "value": 0.1460644,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768176000000,
+      "value": 0.14618663,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768262400000,
+      "value": 0.14604932,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768348800000,
+      "value": 0.14572997,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768435200000,
+      "value": 0.14552258,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768521600000,
+      "value": 0.1456365,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768608000000,
+      "value": 0.14558407,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768694400000,
+      "value": 0.14557821,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768780800000,
+      "value": 0.14559925,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768867200000,
+      "value": 0.1461203,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1768953600000,
+      "value": 0.14641406,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769040000000,
+      "value": 0.14658932,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769126400000,
+      "value": 0.14678071,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769212800000,
+      "value": 0.14679968,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769299200000,
+      "value": 0.14682927,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769385600000,
+      "value": 0.14667912,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769472000000,
+      "value": 0.14669167,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769558400000,
+      "value": 0.14678828,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769644800000,
+      "value": 0.14689446,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769731200000,
+      "value": 0.14717034,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769817600000,
+      "value": 0.1478333,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769904000000,
+      "value": 0.14804146,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1769990400000,
+      "value": 0.14812988,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770076800000,
+      "value": 0.14794946,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770163200000,
+      "value": 0.14813858,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770249600000,
+      "value": 0.14888351,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770336000000,
+      "value": 0.1486306,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770422400000,
+      "value": 0.14854784,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770508800000,
+      "value": 0.14831782,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770595200000,
+      "value": 0.14804889,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770681600000,
+      "value": 0.14800422,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770768000000,
+      "value": 0.1481082,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770854400000,
+      "value": 0.14849824,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1770940800000,
+      "value": 0.14864187,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771027200000,
+      "value": 0.14884746,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771113600000,
+      "value": 0.14878547,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771200000000,
+      "value": 0.14875945,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771286400000,
+      "value": 0.14888807,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771372800000,
+      "value": 0.1485185,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771459200000,
+      "value": 0.1486666,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771545600000,
+      "value": 0.14864419,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771632000000,
+      "value": 0.14869426,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771718400000,
+      "value": 0.14871632,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771804800000,
+      "value": 0.14868134,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771891200000,
+      "value": 0.14862936,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1771977600000,
+      "value": 0.14839164,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772064000000,
+      "value": 0.14815081,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772150400000,
+      "value": 0.14823195,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772236800000,
+      "value": 0.1481805,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772323200000,
+      "value": 0.14814669,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772409600000,
+      "value": 0.1478694,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772496000000,
+      "value": 0.14765411,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772582400000,
+      "value": 0.14735037,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772668800000,
+      "value": 0.14710738,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772755200000,
+      "value": 0.14718361,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772841600000,
+      "value": 0.14718648,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1772928000000,
+      "value": 0.14721163,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773014400000,
+      "value": 0.1471708,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773100800000,
+      "value": 0.14691825,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773187200000,
+      "value": 0.1464545,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773273600000,
+      "value": 0.14624599,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773360000000,
+      "value": 0.14597472,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773446400000,
+      "value": 0.14602303,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773532800000,
+      "value": 0.14671379,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773619200000,
+      "value": 0.14561271,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773705600000,
+      "value": 0.14539683,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773792000000,
+      "value": 0.14529846,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773878400000,
+      "value": 0.14521445,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1773964800000,
+      "value": 0.14530487,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774051200000,
+      "value": 0.14531302,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774137600000,
+      "value": 0.14541914,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774224000000,
+      "value": 0.14517731,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774310400000,
+      "value": 0.14482671,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774396800000,
+      "value": 0.14471459,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774483200000,
+      "value": 0.14477592,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774569600000,
+      "value": 0.144955,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774656000000,
+      "value": 0.14505663,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774742400000,
+      "value": 0.14509159,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774828800000,
+      "value": 0.14526952,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1774915200000,
+      "value": 0.14516608,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775001600000,
+      "value": 0.14517595,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775088000000,
+      "value": 0.14525275,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775174400000,
+      "value": 0.14525708,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775260800000,
+      "value": 0.14520677,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775347200000,
+      "value": 0.14521457,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775433600000,
+      "value": 0.14529124,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775520000000,
+      "value": 0.14514969,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775606400000,
+      "value": 0.14523804,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775692800000,
+      "value": 0.14507247,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775779200000,
+      "value": 0.14467899,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775865600000,
+      "value": 0.14463778,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1775952000000,
+      "value": 0.14464835,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776038400000,
+      "value": 0.14414597,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776124800000,
+      "value": 0.14374104,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776211200000,
+      "value": 0.14318294,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776297600000,
+      "value": 0.14314381,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776384000000,
+      "value": 0.14326531,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776470400000,
+      "value": 0.1432551,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776556800000,
+      "value": 0.14326995,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776643200000,
+      "value": 0.14315594,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776729600000,
+      "value": 0.14295105,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776816000000,
+      "value": 0.14291657,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776902400000,
+      "value": 0.14283347,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1776988800000,
+      "value": 0.14296729,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777075200000,
+      "value": 0.14290708,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777161600000,
+      "value": 0.14291067,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777248000000,
+      "value": 0.14284261,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777334400000,
+      "value": 0.14300991,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777420800000,
+      "value": 0.14311234,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777507200000,
+      "value": 0.14331676,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777593600000,
+      "value": 0.14324594,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777680000000,
+      "value": 0.1432372,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777766400000,
+      "value": 0.14322561,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777852800000,
+      "value": 0.14295754,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1777939200000,
+      "value": 0.14280349,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778025600000,
+      "value": 0.14268415,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778112000000,
+      "value": 0.14285004,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778198400000,
+      "value": 0.14301861,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778284800000,
+      "value": 0.14303923,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778371200000,
+      "value": 0.14300827,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778457600000,
+      "value": 0.14310576,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778544000000,
+      "value": 0.1430662,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778630400000,
+      "value": 0.14329126,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778716800000,
+      "value": 0.14349278,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778803200000,
+      "value": 0.14295754,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778889600000,
+      "value": 0.14297749,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1778976000000,
+      "value": 0.1430119,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779062400000,
+      "value": 0.14341619,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779148800000,
+      "value": 0.14366342,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779235200000,
+      "value": 0.14382172,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779321600000,
+      "value": 0.14393616,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779408000000,
+      "value": 0.1439906,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779494400000,
+      "value": 0.14404308,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779580800000,
+      "value": 0.14412191,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779667200000,
+      "value": 0.1441236,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779753600000,
+      "value": 0.14425792,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779840000000,
+      "value": 0.14458939,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1779926400000,
+      "value": 0.14506878,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780012800000,
+      "value": 0.14521022,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780099200000,
+      "value": 0.14523716,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780185600000,
+      "value": 0.14530101,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780272000000,
+      "value": 0.14542566,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780358400000,
+      "value": 0.14597655,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780444800000,
+      "value": 0.14633261,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780531200000,
+      "value": 0.14663836,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780617600000,
+      "value": 0.14665519,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780704000000,
+      "value": 0.14667919,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780790400000,
+      "value": 0.14668463,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780876800000,
+      "value": 0.14642824,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1780963200000,
+      "value": 0.14644235,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781049600000,
+      "value": 0.14635145,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781136000000,
+      "value": 0.14639828,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781222400000,
+      "value": 0.1460829,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781308800000,
+      "value": 0.14603098,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781395200000,
+      "value": 0.14600563,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781481600000,
+      "value": 0.14584401,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781568000000,
+      "value": 0.14585145,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781654400000,
+      "value": 0.14585675,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781740800000,
+      "value": 0.1459341,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781827200000,
+      "value": 0.14593859,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1781913600000,
+      "value": 0.14590862,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782000000000,
+      "value": 0.14592323,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782086400000,
+      "value": 0.14601,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782172800000,
+      "value": 0.14597208,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782259200000,
+      "value": 0.14611165,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782345600000,
+      "value": 0.14641524,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782432000000,
+      "value": 0.1466098,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782518400000,
+      "value": 0.14657773,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782604800000,
+      "value": 0.14654663,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782691200000,
+      "value": 0.14675604,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782777600000,
+      "value": 0.1467026,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782864000000,
+      "value": 0.14688568,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1782950400000,
+      "value": 0.14714519,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783036800000,
+      "value": 0.14710936,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783123200000,
+      "value": 0.14713576,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783209600000,
+      "value": 0.14717563,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783296000000,
+      "value": 0.14709926,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783382400000,
+      "value": 0.14702521,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783468800000,
+      "value": 0.14696104,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783555200000,
+      "value": 0.14701937,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783641600000,
+      "value": 0.14691113,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783728000000,
+      "value": 0.14688214,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783814400000,
+      "value": 0.14689715,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783900800000,
+      "value": 0.14684904,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1783987200000,
+      "value": 0.14710208,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784073600000,
+      "value": 0.14702065,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784160000000,
+      "value": 0.14703323,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784246400000,
+      "value": 0.14700745,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784332800000,
+      "value": 0.14699707,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784419200000,
+      "value": 0.14707592,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784505600000,
+      "value": 0.1469612,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784592000000,
+      "value": 0.14692546,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784678400000,
+      "value": 0.14684328,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784764800000,
+      "value": 0.14701427,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784851200000,
+      "value": 0.1471724,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1784937600000,
+      "value": 0.14716468,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785024000000,
+      "value": 0.1472166,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785110400000,
+      "value": 0.14747948,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785196800000,
+      "value": 0.14750647,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785283200000,
+      "value": 0.14776623,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785369600000,
+      "value": 0.14813854,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785456000000,
+      "value": 0.14845339,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785542400000,
+      "value": 0.14856781,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785628800000,
+      "value": 0.14866277,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785715200000,
+      "value": 0.14892712,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785801600000,
+      "value": 0.14872686,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785888000000,
+      "value": 0.14842895,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1785974400000,
+      "value": 0.14836871,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786060800000,
+      "value": 0.14837823,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786147200000,
+      "value": 0.14845656,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786233600000,
+      "value": 0.14856258,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786320000000,
+      "value": 0.14876824,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786406400000,
+      "value": 0.14892463,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786492800000,
+      "value": 0.1489744,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786579200000,
+      "value": 0.14909593,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786665600000,
+      "value": 0.14926735,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786752000000,
+      "value": 0.1492595,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786838400000,
+      "value": 0.1492393,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1786924800000,
+      "value": 0.14936505,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787011200000,
+      "value": 0.14911776,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787097600000,
+      "value": 0.14907748,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787184000000,
+      "value": 0.14855538,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787270400000,
+      "value": 0.14860748,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787356800000,
+      "value": 0.14889445,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787443200000,
+      "value": 0.14890109,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787529600000,
+      "value": 0.148649,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787616000000,
+      "value": 0.1485719,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787702400000,
+      "value": 0.14813909,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787788800000,
+      "value": 0.14801723,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787875200000,
+      "value": 0.14787577,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1787961600000,
+      "value": 0.14787589,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788048000000,
+      "value": 0.14790224,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788134400000,
+      "value": 0.14781814,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788220800000,
+      "value": 0.14787569,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788307200000,
+      "value": 0.14801083,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788393600000,
+      "value": 0.14812086,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788480000000,
+      "value": 0.14788276,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788566400000,
+      "value": 0.14773459,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788652800000,
+      "value": 0.14779661,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788739200000,
+      "value": 0.14782745,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788825600000,
+      "value": 0.14792949,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788912000000,
+      "value": 0.14807498,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1788998400000,
+      "value": 0.14791329,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789084800000,
+      "value": 0.14799503,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789171200000,
+      "value": 0.14803157,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789257600000,
+      "value": 0.14804769,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789344000000,
+      "value": 0.14816019,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789430400000,
+      "value": 0.14829407,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789516800000,
+      "value": 0.14841525,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789603200000,
+      "value": 0.14866586,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789689600000,
+      "value": 0.14882492,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789776000000,
+      "value": 0.14891035,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789862400000,
+      "value": 0.149002,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1789948800000,
+      "value": 0.14899168,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790035200000,
+      "value": 0.14855503,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790121600000,
+      "value": 0.1482101,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790208000000,
+      "value": 0.14786876,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790294400000,
+      "value": 0.14763736,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790380800000,
+      "value": 0.14757751,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790467200000,
+      "value": 0.14749341,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790553600000,
+      "value": 0.14744163,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790640000000,
+      "value": 0.14744486,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790726400000,
+      "value": 0.14715267,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790812800000,
+      "value": 0.14721442,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790899200000,
+      "value": 0.14696777,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1790985600000,
+      "value": 0.14695977,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791072000000,
+      "value": 0.14692348,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791158400000,
+      "value": 0.14678055,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791244800000,
+      "value": 0.14672226,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791331200000,
+      "value": 0.14692649,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791417600000,
+      "value": 0.14711054,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791504000000,
+      "value": 0.14738328,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791590400000,
+      "value": 0.14746976,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791676800000,
+      "value": 0.14751706,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791763200000,
+      "value": 0.1474979,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791849600000,
+      "value": 0.14749546,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1791936000000,
+      "value": 0.14740637,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792022400000,
+      "value": 0.14772408,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792108800000,
+      "value": 0.147718,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792195200000,
+      "value": 0.14780852,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792281600000,
+      "value": 0.14777868,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792368000000,
+      "value": 0.14790851,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792454400000,
+      "value": 0.148149,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792540800000,
+      "value": 0.14802118,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792627200000,
+      "value": 0.14781157,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792713600000,
+      "value": 0.14814682,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792800000000,
+      "value": 0.1481909,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792886400000,
+      "value": 0.14821411,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1792972800000,
+      "value": 0.14850366,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793059200000,
+      "value": 0.14845016,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793145600000,
+      "value": 0.14860529,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793232000000,
+      "value": 0.14766121,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793318400000,
+      "value": 0.14781416,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793404800000,
+      "value": 0.14779655,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793491200000,
+      "value": 0.14743758,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793577600000,
+      "value": 0.14763858,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793664000000,
+      "value": 0.14777832,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793750400000,
+      "value": 0.14762395,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793836800000,
+      "value": 0.14758514,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1793923200000,
+      "value": 0.14759108,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794009600000,
+      "value": 0.1474443,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794096000000,
+      "value": 0.14736911,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794182400000,
+      "value": 0.14759937,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794268800000,
+      "value": 0.14790723,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794355200000,
+      "value": 0.14804318,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794441600000,
+      "value": 0.14796027,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794528000000,
+      "value": 0.14781242,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794614400000,
+      "value": 0.14765064,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794700800000,
+      "value": 0.14744157,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794787200000,
+      "value": 0.147616,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794873600000,
+      "value": 0.14755582,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1794960000000,
+      "value": 0.14735422,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795046400000,
+      "value": 0.14738146,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795132800000,
+      "value": 0.14735382,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795219200000,
+      "value": 0.14687656,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795305600000,
+      "value": 0.1468915,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795392000000,
+      "value": 0.1470238,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795478400000,
+      "value": 0.14701282,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795564800000,
+      "value": 0.14732524,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795651200000,
+      "value": 0.14718313,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795737600000,
+      "value": 0.14729818,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795824000000,
+      "value": 0.14679324,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795910400000,
+      "value": 0.14713941,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1795996800000,
+      "value": 0.1476762,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796083200000,
+      "value": 0.14795536,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796169600000,
+      "value": 0.14832116,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796256000000,
+      "value": 0.14927583,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796342400000,
+      "value": 0.15042669,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796428800000,
+      "value": 0.15030278,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796515200000,
+      "value": 0.15007541,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796601600000,
+      "value": 0.14954594,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796688000000,
+      "value": 0.14947304,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796774400000,
+      "value": 0.14920286,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796860800000,
+      "value": 0.14880764,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1796947200000,
+      "value": 0.14896004,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1797033600000,
+      "value": 0.14895661,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1797120000000,
+      "value": 0.14885767,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1797206400000,
+      "value": 0.14844683,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1797292800000,
+      "value": 0.14790696,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1797379200000,
+      "value": 0.14812129,
+      "last_modified": 1797553823404
+    },
+    {
+      "timestamp": 1797465600000,
+      "value": 0.14523801,
+      "last_modified": 1797559568312
+    },
+    {
+      "timestamp": 1797552000000,
+      "value": 0.14458732,
+      "last_modified": 1797642311736
+    },
+    {
+      "timestamp": 1797638400000,
+      "value": 0.14458732,
+      "last_modified": 1797642311736
+    }
+  ]
+}
